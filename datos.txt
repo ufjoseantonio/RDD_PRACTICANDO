@@ -1,0 +1,44 @@
+RECIBO DE VENTA 001-00452
+Tienda de abarrotes Doña Maria
+Fecha: 14 de enero de 2026
+Producto: Leche Gloria - Cantidad: 2 - Precio: 10.00
+Producto: Pan de molde - Cantidad: 1 - Precio: 7.50
+ERROR_LECTURA_OCR: @#!
+Total a pagar: 17.50 soles
+Gracias por su compra en Lima
+FACTURA SIMPLIFICADA 002-99
+Bodega Central S.A.C.
+Fecha: 13 de enero de 2026
+Producto: Arroz costeño 5kg - Cantidad: 1 - Precio: 22.00
+Producto: Aceite Primor 1L - Cantidad: 3 - Precio: 36.00
+Total a pagar: 58.00 soles
+Distrito: San Juan de Miraflores
+RECIBO DE VENTA 001-00453
+Tienda de abarrotes Doña Maria
+Producto: Huevos x 30 - Cantidad: 1 - Precio: 15.00
+Producto: Yogurt Gloria - Cantidad: 2 - Precio: 12.00
+ERROR_LECTURA_OCR: *****
+Total a pagar: 27.00 soles
+Metodo de pago: Efectivo
+FACTURA SIMPLIFICADA 002-100
+Bodega Central S.A.C.
+Producto: Detergente Bolívar - Cantidad: 1 - Precio: 18.00
+Producto: Esponja de cocina - Cantidad: 5 - Precio: 10.00
+Total a pagar: 28.00 soles
+Estado: Pagado
+RECIBO DE VENTA 001-00454
+Tienda de abarrotes Doña Maria
+Producto: Café Altomayo - Cantidad: 1 - Precio: 14.50
+Producto: Azúcar rubia 1kg - Cantidad: 4 - Precio: 16.00
+Total a pagar: 30.50 soles
+Ubicación: Lima, Perú
+FACTURA SIMPLIFICADA 002-101
+Bodega Central S.A.C.
+Producto: Gaseosa Inka Kola 3L - Cantidad: 2 - Precio: 24.00
+Producto: Agua San Mateo - Cantidad: 6 - Precio: 12.00
+Total a pagar: 36.00 soles
+Nota: Cliente frecuente
+RECIBO DE VENTA 001-00455
+Tienda de abarrotes Doña Maria
+Producto: Atún Real - Cantidad: 3 - Precio: 18.00
+Total a pagar: 18.00 soles
